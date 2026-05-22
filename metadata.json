@@ -1,0 +1,6 @@
+{
+  "name": "Telco Swarm Chat",
+  "description": "Enterprise-grade multi-agent Telco Customer Operations assistant connected to Python Swarm backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
